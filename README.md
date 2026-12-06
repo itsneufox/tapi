@@ -1,5 +1,9 @@
 # tapi
 
+> [!NOTE]
+> tapi is archived. I'm not working on it anymore.
+> Use [pawnkit](https://pawnkit.dev/) instead ([GitHub](https://github.com/pawnkit)).
+
 A command-line tool that doesn't suck for SA-MP and open.mp development.
 
 ## What's this?
